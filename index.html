@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ereny Beshoy Saied | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F6F8;--surface:#FFFFFF;--ink:#172033;--muted:#5B6578;--line:#DCE2EA;--accent:#0E7C6B;--accent-soft:#E2F3EF;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0F1522;--surface:#172033;--ink:#E8ECF2;--muted:#9AA5B8;--line:#2A3550;--accent:#3CC6AE;--accent-soft:#16342F;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.8 "IBM Plex Sans Arabic",system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,"IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.35}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.5rem}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:center;padding:5rem 0}
+.hero h1{font-size:clamp(1.9rem,4.2vw,2.9rem);font-weight:700}
+.photo{position:relative;justify-self:center}
+.photo img{width:min(220px,50vw);aspect-ratio:1;object-fit:cover;object-position:top;border-radius:50%;border:6px solid var(--surface);position:relative;z-index:1}
+.photo::before{content:"";position:absolute;inset:-18px;border-radius:50%;border:2px dashed var(--accent);opacity:.5}
+section{padding:4rem 0;border-top:1px solid var(--line)}
+section h2{font-size:1.9rem;margin-bottom:2rem}
+.project{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:2rem}
+.project h3{font-size:1.35rem;margin-bottom:1rem}
+.project p{color:var(--muted)}
+.project img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);margin:1.5rem 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem}
+.tags span{font-size:.85rem;padding:.25rem .75rem;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.5rem}
+.skill h3{font-size:1.05rem;margin-bottom:.6rem}
+.skill p{color:var(--muted);font-size:.98rem}
+.contact-list{display:flex;flex-wrap:wrap;gap:.75rem 2rem;align-items:center}
+.contact-list a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .15s}
+.contact-list a:hover{border-color:var(--accent)}
+.contact-list span{color:var(--muted);font-size:.9rem;margin-inline-end:.35rem}
+@media (max-width:760px){.hero{grid-template-columns:1fr;text-align:center;padding:2.5rem 0 3.5rem}.photo{order:-1}.skills{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+<div>
+<h1>Ereny Beshoy Saied</h1>
+</div>
+<div class="photo"><img src="photo.jpg" alt="Ereny Beshoy Saied"></div>
+</header>
+
+<section id="project">
+<h2>المشروع</h2>
+<article class="project">
+<h3>نظام الأمن السيبراني الذكي والأمان المادي</h3>
+<p>نظام أمني مكون من محطتين مبني بلوحات ESP32 تتواصل لاسلكيا عبر ESP-NOW. المحطة الأولى تكتشف الحركة والاهتزاز، وتتحقق من كلمات المرور باستخدام لوحة مفاتيح 4x4، وتوفر أوضاع عادي وإيقاف وطوارئ. المحطة الثانية تعرض سجلات الأحداث الحية ورسم بياني على شاشتين OLED، وتصدر إنذارا ثلاثي النغمات وتضيء مصابيح LED للحالة، بينما يرسل كل حدث إلى خلفية لتحليل الذكاء الاصطناعي. يجمع بين الفيزياء والبرمجة <span dir="ltr">C++</span> وأنظمة الحاسوب.</p>
+<img src="project.jpg" alt="مخطط نظام الأمن الذكي بمحطتي ESP32">
+<div class="tags"><span>ESP32</span><span dir="ltr">C++</span><span>ESP-NOW</span><span>I2C</span><span>إنترنت الأشياء</span><span>الفيزياء</span><span>الأمن السيبراني</span><span>الذكاء الاصطناعي</span></div>
+</article>
+</section>
+
+<section id="skills">
+<h2>المهارات</h2>
+<div class="skills">
+<div class="skill"><h3>البرامج</h3><p><span dir="ltr">C++</span> أردوينو، HTML و CSS</p></div>
+<div class="skill"><h3>الأجهزة وإنترنت الأشياء</h3><p>ESP32 وأردوينو، تكامل المستشعرات، ESP-NOW و I2C</p></div>
+<div class="skill"><h3>أساسيات الحاسوب</h3><p>أجهزة الكمبيوتر، أساسيات الأمن السيبراني، تطبيقات الفيزياء</p></div>
+<div class="skill"><h3>شخصي</h3><p>حل المشكلات، العمل الجماعي</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>التواصل</h2>
+<div class="contact-list">
+<p><span>البريد الإلكتروني</span><a href="mailto:erinybishoy2018@icloud.com" dir="ltr">erinybishoy2018@icloud.com</a></p>
+<p><span>الهاتف</span><a href="tel:+201272678030" dir="ltr">01272678030</a></p>
+</div>
+</section>
+
+</div>
+</body>
+</html>
